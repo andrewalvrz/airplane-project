@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.oop.airplane.controllers.BookSeatController"
+            style="-fx-background-color: white;">
+    <top>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <children>
+                <Label text="Select Flight:" />
+                <ComboBox fx:id="cbFlights" prefWidth="300" />
+                <Label fx:id="lblSelectedFlight" text="No flight selected" />
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <GridPane fx:id="seatGrid" hgap="10" vgap="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20" />
+            </padding>
+        </GridPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <children>
+                <Button fx:id="btnBack" text="Back" onAction="#goBack"/>
+            </children>
+        </HBox>
+    </bottom>
+</BorderPane>
